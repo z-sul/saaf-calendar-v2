@@ -46,7 +46,7 @@ export const internalEvents = [
     title: "بطولة المنطقة الغربية والجنوبية",
     startDate: "2026-09-24",
     endDate: "2026-09-26",
-    location: "جدة",
+    location: "المدينة",
     type: "بطولة",
   },
   {
